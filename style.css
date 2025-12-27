@@ -1,0 +1,145 @@
+/* Font */
+@import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 100;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Anek Devanagari", "Montserrat", sans-serif;
+    font-weight: 1000;
+    font-style: normal;
+    align-items: center;
+    text-align: center;
+}
+
+body {
+   background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+   min-height: 200%;
+   background-attachment: fixed;
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+}
+
+#nav-bar{
+    height: 80px;
+    background-color: seashell;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px 20px 75px;
+    border-radius: 20px;
+    transition: all 0.5s ease;
+}
+
+#nav-bar .Logo {
+    color: rgb(46, 224, 236);
+    font-size: 30px;
+    font-weight: 2000;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    display:flex;
+    align-items: center;
+}
+
+#nav-bar .nav-bar-link{
+    display:flex;
+    list-style: none;
+    gap:25px;
+    display:flex;
+}
+
+#nav-bar .nav-bar-link li a {
+    color: #4b4b4bbd;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.3rem;
+    padding: 10px 10px;
+    transition: all 0.5s ease;
+    border-radius: 25px;
+    display:flex;
+}
+
+#nav-bar .nav-bar-link li a:hover,
+#nav-bar .nav-bar-link li a:active {
+    color: #ffffff;
+    background-color: hsl(60, 1%, 59%);
+    border-radius: 10px;
+    display: flex;;
+}
+
+#header {
+    text-align: left;
+    padding: 170px 200px;
+    color:hwb(207 9% 7%);
+    align-items: center;
+}
+
+#nav-bar .nav-bar-link li .Contact {
+    background-color: hwb(24 5% 5%);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+#nav-bar .nav-bar-link li .Contact:hover {
+    background-color:rgb(0, 0, 0);
+    color:rgb(255, 174, 0)
+    
+}
+
+#header h1 {
+    font-size: 60px;
+    margin: 0px 100px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#header h2 {
+    font-size: 60px;
+    margin: 0px 100px;
+    font-weight: bold;
+}   
+
+#header h3 {
+    font-size: 25px;
+    margin: 0px 100px;
+    font-weight: bold;
+}
+
+#header p {
+    font-size: 20px;
+    text-align: center;
+    padding: 20px 100px;
+}
+
+#header button {
+    padding: 15px 50px;
+    font-size: 20px;
+    margin: 10px 100px;
+    color: hwb(0 0% 100%);
+    background-color: hwb(24 5% 5%);
+    border-radius: 25px;
+    cursor: pointer;
+    border: none;
+}
+
+#header button:hover {
+    background-color: rgb(0, 0, 0);
+    color: hwb(24 5% 5%);
+    transition: all 0.3s ease;
+}
+
+#header button:active {
+    transform: scale(0.98);
+}
+
+#header img {
+    width: 500px;
+    height: auto;
+    margin-left: 450px;
+    display: flex;
+    border-radius: 50%;
+    align-items: center;
+    padding: 0;
+}
