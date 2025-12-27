@@ -1,6 +1,7 @@
 /* Font */
 @import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
     margin: 100;
@@ -119,15 +120,18 @@ body {
     margin: 10px 100px;
     color: hwb(0 0% 100%);
     background-color: hwb(24 5% 5%);
-    border-radius: 25px;
+    border-radius: 20px;
     cursor: pointer;
     border: none;
+    font-family: "Montserrat", sans-serif;
 }
 
 #header button:hover {
     background-color: rgb(0, 0, 0);
     color: hwb(24 5% 5%);
     transition: all 0.3s ease;
+    
+    
 }
 
 #header button:active {
@@ -139,7 +143,7 @@ body {
     height: auto;
     margin-left: 450px;
     display: flex;
-    border-radius: 50%;
+    border-radius: 20px;
     align-items: center;
     padding: 0;
 }
